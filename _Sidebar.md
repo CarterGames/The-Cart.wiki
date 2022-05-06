@@ -7,7 +7,7 @@
 - [Referencing]
 
 #### Utility Systems
-- [ClampedLoopingValues]
+- [Clamped & Looping Values]
 - [Events]
 - [MinMax]
 
@@ -21,6 +21,6 @@
 [Referencing]: https://github.com/JonathanMCarter/Erissa/tree/main/General/Referencing
 
 <!-- Utility Systems -->
-[ClampedLoopingValues]: https://github.com/JonathanMCarter/Erissa/tree/main/Utility%20Systems/Clamped%20%26%20Looping%20Values
+[Clamped & Looping Values]: https://github.com/JonathanMCarter/Erissa/tree/main/Utility%20Systems/Clamped%20%26%20Looping%20Values
 [Events]: https://github.com/JonathanMCarter/Erissa/tree/main/Utility%20Systems/Events
 [MinMax]: https://github.com/JonathanMCarter/Erissa/tree/main/Utility%20Systems/MixMax
