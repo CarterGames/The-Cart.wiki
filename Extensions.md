@@ -1,5 +1,4 @@
-![Extensions](https://user-images.githubusercontent.com/33253710/167199479-1fa68b63-fcbf-468c-9e2e-cfd655d4060e.jpg)
-
+![Extensions](https://user-images.githubusercontent.com/33253710/167199967-01a95c6c-b350-4b88-9fad-4bcca5f133fb.jpg)
 
 <p align=center>A collection of extensions scripts to help with some common value edits that take a lot of space/time to write.</p>
 
