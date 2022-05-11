@@ -3,7 +3,7 @@
 <p align=center>Classes to help with referencing between scripts.</p>
 
 # Usage
-The class is static so all you need to do is to use the classes method <code>GetComponentFromScene()</code> or <code>GetComponentsFromScene()</code>. Note this just gets from the active scene. If using a multi-scene setup then its recommended you get <code>MultiSceneElly</code> from <a href="https://github.com/JonathanMCarter/MultiScene">Multiscene</a>. The script works by getting all root objects in the scene and checking their children for the scrip tin question instead of going through each object individually.
+The class is static so all you need to do is to use the classes method <code>GetComponentFromScene()</code> or <code>GetComponentsFromScene()</code>. Note this just gets from the active scene. If using a multi-scene setup then its recommended you get <code>MultiSceneRef</code> from <a href="https://github.com/JonathanMCarter/MultiScene">Multiscene</a>. The script works by getting all root objects in the scene and checking their children for the scrip tin question instead of going through each object individually.
 
 For a single reference of just 1 object/script use the following. This uses the multiple get method but returns the first found. 
 
