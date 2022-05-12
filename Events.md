@@ -23,3 +23,6 @@ For events with parameters there are 8 extra classes in the <code>Evt.cs</code> 
 Raising events is essentially invoking the action. It is done by just calling the <code>Raise()</code> method on the event you want to call. Using the examples from above again to showcase this:
 
 ![Events Example 3](https://user-images.githubusercontent.com/33253710/167203658-4b3b7e2c-00ee-4214-8f51-4ba90b479545.png)
+
+## Delayed Events
+You can use delayed events from the <code>DelayedEvt.cs</code> class. It works exactly the same as the standard Evt class with the exception of the raise method having an extra option parameter for the delay. The delay is defined in milliseconds, so 1000 = 1 second & 500 = 0.5 etc.
