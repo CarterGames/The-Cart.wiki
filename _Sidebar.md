@@ -6,6 +6,9 @@
 - [Misc]
 - [Referencing]
 
+#### Modular Components
+- [CachedRef]
+
 #### Utility Systems
 - [Clamped & Looping Values]
 - [Events]
@@ -19,6 +22,9 @@
 [Get]: https://github.com/JonathanMCarter/Erissa/wiki/Get
 [Misc]: https://github.com/JonathanMCarter/Erissa/wiki/Misc
 [Referencing]: https://github.com/JonathanMCarter/Erissa/wiki/Referencing
+
+<!-- Modular Components -->
+[CachedRef]: https://github.com/JonathanMCarter/Erissa/wiki/CachedRef
 
 <!-- Utility Systems -->
 [Clamped & Looping Values]: https://github.com/JonathanMCarter/Erissa/wiki/Clamped-&-Looping-Values
