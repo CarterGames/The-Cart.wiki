@@ -10,13 +10,22 @@
 # Summary
 This is a class, so you use it as you'd expect with a normal custom class. The class need to be initialised via the constructor for it to function. While it can be setup using the <code>SetGetAction(Func)</code> method, it will not try to get the cached value until the value is first used in your project. 
 
+<br>
+
+
 ## Definition
 ![CachedRef-0](https://user-images.githubusercontent.com/33253710/169392509-538dfff3-af71-4ccf-a6a7-6599b00ba7d3.png)
+
+<br>
+
 
 ## Initialise
 The constructor takes a <code>Func</code> to let the system reference the value for you. This can be anything like <code>GetComponent</code>, <code>FindObjectOfType</code> or any other method that returns the type you are caching.  
 
 ![CachedRef-1](https://user-images.githubusercontent.com/33253710/169392653-87d77564-6def-4160-a88a-9caedce3f179.png)
+
+<br>
+
 
 ## Usage
 To access the cached value, you can use the property <code>Value</code> or via the implicit operator. 
@@ -27,7 +36,7 @@ To access the cached value, you can use the property <code>Value</code> or via t
 
 <br>
 
-# Methods
+## Methods
 Method | Description | Example
 --- | --- | ---
 <code> SetGetAction </code> | Sets the get action to the entered function. | ![CachedRef-4](https://user-images.githubusercontent.com/33253710/169395294-40d5987c-3310-444c-ad0e-aeeec4a47719.png)
