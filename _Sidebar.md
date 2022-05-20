@@ -8,6 +8,7 @@
 
 #### Modular Components
 - [CachedRef]
+- [Instance]
 
 #### Utility Systems
 - [Clamped & Looping Values]
@@ -25,6 +26,7 @@
 
 <!-- Modular Components -->
 [CachedRef]: https://github.com/JonathanMCarter/Erissa/wiki/CachedRef
+[Instance]: https://github.com/JonathanMCarter/Erissa/wiki/Instance
 
 <!-- Utility Systems -->
 [Clamped & Looping Values]: https://github.com/JonathanMCarter/Erissa/wiki/Clamped-&-Looping-Values
