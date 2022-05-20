@@ -8,7 +8,7 @@
 <br>
 
 # Summary
-This is a class, so you use it as you'd expect with a normal custom class. The class need to be initialised via the constructor for it to function. While it can be setup using the <code>SetGetAction(Func<T> action)</code> method, it will not try to get the cached value until the value is first used in your project. 
+This is a class, so you use it as you'd expect with a normal custom class. The class need to be initialised via the constructor for it to function. While it can be setup using the <code>SetGetAction(Func)</code> method, it will not try to get the cached value until the value is first used in your project. 
 
 ## Definition
 ![CachedRef-0](https://user-images.githubusercontent.com/33253710/169392509-538dfff3-af71-4ccf-a6a7-6599b00ba7d3.png)
