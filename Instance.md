@@ -11,9 +11,12 @@
 # Summary
 This is a class, so you use it as you'd expect with a normal custom class. The class need to be initialised via the constructor for it to function. The make the instance static you'll just need to define your field as static and it will work like a static instance as you'd normally write it. 
 
+<br>
+
 ## Definition
 ![Instance_01](https://user-images.githubusercontent.com/33253710/169563775-a74d90a5-0185-41c4-a7fd-e126e105e15f.png)
 
+<br>
 
 ## Initialise
 The constructor takes a either a reference of the type or a <code>Func</code> to let the system reference the value for you. This can be anything like <code>GetComponent</code>, <code>FindObjectOfType</code> or any other method that returns the type you are caching.  
@@ -21,6 +24,7 @@ The constructor takes a either a reference of the type or a <code>Func</code> to
 ![instance_02](https://user-images.githubusercontent.com/33253710/169563828-0cac4e17-13f6-49b7-ad03-dc4b0505a5dc.png)<br>
 ![instance_02_02](https://user-images.githubusercontent.com/33253710/169564194-c1819633-c0c3-4b17-b087-ec82c298308e.png)
 
+<br>
 
 ## Usage
 To access the instance value, you can use the property <code>Value</code> or via the implicit operator.
