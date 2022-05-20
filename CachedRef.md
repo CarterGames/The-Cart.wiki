@@ -14,7 +14,7 @@ This is a class, so you use it as you'd expect with a normal custom class. The c
 ![CachedRef-0](https://user-images.githubusercontent.com/33253710/169392509-538dfff3-af71-4ccf-a6a7-6599b00ba7d3.png)
 
 ## Initialise
-The constructor takes a <code>Func</code> to let the system reference the value for you. This can be anything like <code>GetComponent</code>, <code>FindObjectOfType</code> or any other method that returns the tyoe you are caching.  
+The constructor takes a <code>Func</code> to let the system reference the value for you. This can be anything like <code>GetComponent</code>, <code>FindObjectOfType</code> or any other method that returns the type you are caching.  
 
 ![CachedRef-1](https://user-images.githubusercontent.com/33253710/169392653-87d77564-6def-4160-a88a-9caedce3f179.png)
 
