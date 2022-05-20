@@ -2,17 +2,30 @@
 
 <p align=center>A collection of extensions scripts to help with some common value edits that take a lot of space/time to write.</p>
 
-# Upcoming
-- Transform Extensions
-- Colour Extensions
-- Int/Float/Double Extensions
-- TryGet Extensions
-- Canvas Extensions
-- Canvas Group Extensions
+# Table of Contents
+- [Array Extensions](#Array-Extensions)
+- [Vector Extensions](#Vector-Extensions)
 
-# Usage
+<br>
 
+# Summary
 All of the scripts are extension classes so all methods in them are designed to be used like <code>ToString()</code> does. 
+
+
+<br>
+
+# Classes
+
+### Array Extensions
+Provides some useful methods for dealing with arrays.
+
+Method | Description | Example
+--- | --- | ---
+<code>IsEmptyOrNull</code> | Checks to see if the array is empty or null. | ![ArrayExtensions_01](https://user-images.githubusercontent.com/33253710/169566458-bf498d25-1958-4047-9021-6f3625e284a0.png)
+
+
+<br>
+
 
 ### Vector Extensions
 Provides some useful methods for some vector math that I sometimes forget the ordering of or how to write off the top of my head.
