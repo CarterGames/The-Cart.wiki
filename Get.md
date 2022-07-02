@@ -1,6 +1,11 @@
-![Get](https://user-images.githubusercontent.com/33253710/167202251-c1b87031-2a7a-49f2-ac2d-4c8431242f8b.jpg)
+![Get](https://user-images.githubusercontent.com/33253710/177016346-6f12046c-7ee8-40a7-b8e7-fb2b2f30d1ca.jpg)
 
 <p align=center>A collection of helpers scripts that return values like getters.</p>
+
+# Namespace
+<code>Scarlet.General</code>
+
+<br>
 
 # Upcoming
 - <b>Random</b>, A class which returns random values.
