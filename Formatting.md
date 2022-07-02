@@ -1,6 +1,11 @@
-![Formatting](https://user-images.githubusercontent.com/33253710/167202058-a03e1f1f-5438-4202-9134-b5b5e6012260.jpg)
+![Formatting](https://user-images.githubusercontent.com/33253710/177016315-6253ac3d-5a77-4ebc-a714-8faeb5cd1cf6.jpg)
 
 <p align=center>Some helper classes for formatting numbers in different ways.</p>
+
+# Namespace
+<code>Scarlet.General</code>
+
+<br>
 
 # Classes
 - <b>Position Format</b>, handles formatting numbers into positions like in a race or on a leaderboard.
