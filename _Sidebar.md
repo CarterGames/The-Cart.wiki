@@ -11,10 +11,12 @@
 - [Instance]
 - [ObjectPool]
 
-#### Utility Systems
+#### Systems
 - [Clamped & Looping Values]
 - [Events]
 - [MinMax]
+- Panels
+- Easing
 
 [Home]: https://github.com/JonathanMCarter/Erissa/wiki
 
