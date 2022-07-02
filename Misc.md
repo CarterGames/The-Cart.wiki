@@ -1,6 +1,11 @@
-![Misc](https://user-images.githubusercontent.com/33253710/167202495-e1d708f6-bac9-4d40-86e6-89a1bf1a0297.jpg)
+![Misc](https://user-images.githubusercontent.com/33253710/177016499-d930c6fb-4265-4616-8f76-2f77d72949ac.jpg)
 
 <p align=center>A collection of scripts that don't fit in any other folder.</p>
+
+# Namespace
+<code>Scarlet.General</code>
+
+<br>
 
 # Contents
 - <b>OpenURL</b> - Provides methods for opening web URLs
