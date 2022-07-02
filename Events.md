@@ -3,7 +3,7 @@
 <p align=center>The events system is a simple extension to system actions that makes sure no method is over-subscribed to.</p>
 
 # Namespace
-<code>Scarlet.ModularComponents</code>
+<code>Scarlet.EventsSystem</code>
 
 <br>
 
