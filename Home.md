@@ -1,6 +1,6 @@
-![Banner](https://user-images.githubusercontent.com/33253710/167205843-cb8e50cd-9c5b-4104-a3c0-aca86eff71ea.jpg)
+![Banner V2](https://user-images.githubusercontent.com/33253710/177015841-3e7b3de3-784d-48a6-a32f-0643268420b5.jpg)
 
-# Erissa Library
+# Scarlet Library
 > Version 0.1.0
 
 A work in progress code library of verified systems that I use in my projects made publically available with documentation for all parts of the project. This will be updated in small steps as each system is tested and to ensure it works as it was intended before being publically released to the main branch. 
@@ -30,9 +30,6 @@ It is still early days for this project, so more will be added once it has been 
 Simply download the repo and import its contents into Unity or download the latest release and import the package into Unity with the custom package import. In the future there will be the git URL option as well, but that is a bit down the line. 
 
 ## F.A.Q
-Why Erissa?
-> Honestly, I just couldn't think of a project name for a code base that I actually liked. So, I just picked the first name to came to mind that sounded nice, and Erissa was that name. Its meaning is also approipate to the code I usally produce xD
-
 What is the overall goal for this project?
 > For me it is to have a stable base code library that I can adapt of work off in a variety of game projects. 
 
@@ -50,4 +47,4 @@ Can I make suggestions for changes?
 
 
 ## Credit
-Logo Girl Art - <a href="https://www.flaticon.com/free-icons/girl" title="girl icons">Girl icons created by Victoruler - Flaticon</a>
+Rose Icon - <a href="https://www.flaticon.com/free-icons/rose" title="rose icons">Rose icons created by Eucalyp - Flaticon</a>
