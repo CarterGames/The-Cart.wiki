@@ -3,7 +3,7 @@
 <p align=center>A system for getting a value between a set min and max value.</p>
 
 # Namespace
-<code>Scarlet.MinMax</code>
+<code>Scarlet.General</code>
 
 <br>
 
