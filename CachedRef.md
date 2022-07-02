@@ -1,9 +1,9 @@
-![CachedRef](https://user-images.githubusercontent.com/33253710/169390040-245749b6-d08c-4373-a754-4c1461bac0f9.jpg)
+![CachedRef](https://user-images.githubusercontent.com/33253710/177016368-76a9501d-b990-4679-9f67-58a3ebc950c5.jpg)
 
 <p align=center>A modular class to handle caching references of any class or object.</p>
 
 # Namespace
-<code>Erissa.ModularComponents</code>
+<code>Scarlet.ModularComponents</code>
 
 <br>
 
