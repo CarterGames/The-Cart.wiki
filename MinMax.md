@@ -1,6 +1,11 @@
-![MinMax](https://user-images.githubusercontent.com/33253710/167203891-b0a3fddb-211a-4808-ae24-e36e33c100c6.jpg)
+![MinMax](https://user-images.githubusercontent.com/33253710/177016549-3191c1fb-a02f-4123-b720-dfcbcd89b509.jpg)
 
 <p align=center>A system for getting a value between a set min and max value.</p>
+
+# Namespace
+<code>Scarlet.MinMax</code>
+
+<br>
 
 The Min/Max system is handy for getting values between a min & max range. Most useful for getting a random value between a range that you can define in 1 field instead of multiple. 
 
