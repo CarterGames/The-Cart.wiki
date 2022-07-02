@@ -1,10 +1,9 @@
-![Instance](https://user-images.githubusercontent.com/33253710/169563514-ce2b9898-f37a-4bbe-a8b0-de665b59ddb8.jpg)
-
+![Instance](https://user-images.githubusercontent.com/33253710/177016517-d71b0b65-92ba-4fa1-9c89-ad0756b12dc2.jpg)
 
 <p align=center>A modular class to handle an instance of another class. Ideal for static instances of a class that also needs to be instanced more than once. </p>
 
 # Namespace
-<code>Erissa.ModularComponents</code>
+<code>Scarlet.ModularComponents</code>
 
 <br>
 
