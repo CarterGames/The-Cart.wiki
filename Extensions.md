@@ -1,6 +1,11 @@
-![Extensions](https://user-images.githubusercontent.com/33253710/167199967-01a95c6c-b350-4b88-9fad-4bcca5f133fb.jpg)
+![Extensions](https://user-images.githubusercontent.com/33253710/177016206-bdee4c1b-7b29-4106-a057-556ce4e9238d.jpg)
 
 <p align=center>A collection of extensions scripts to help with some common value edits that take a lot of space/time to write.</p>
+
+# Namespace
+<code>Scarlet.Extensions</code>
+
+<br>
 
 # Table of Contents
 - [Array Extensions](#Array-Extensions)
