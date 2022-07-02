@@ -1,9 +1,9 @@
-![ObjectPool](https://user-images.githubusercontent.com/33253710/169567024-e0f82f30-7716-44aa-8cf8-17b0d619b707.jpg)
+![ObjectPool](https://user-images.githubusercontent.com/33253710/177016523-12da409f-0317-4d0f-bdce-5c245d426896.jpg)
 
 <p align=center>A modular class to handle basic generic object pooling.</p>
 
 # Namespace
-<code>Erissa.ModularComponents</code>
+<code>Scarlet.ModularComponents</code>
 
 <br>
 
