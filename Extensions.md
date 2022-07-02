@@ -3,7 +3,7 @@
 <p align=center>A collection of extensions scripts to help with some common value edits that take a lot of space/time to write.</p>
 
 # Namespace
-<code>Scarlet.Extensions</code>
+<code>Scarlet.General</code>
 
 <br>
 
