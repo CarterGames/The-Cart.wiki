@@ -1,11 +1,11 @@
 ![Events](https://user-images.githubusercontent.com/33253710/177016392-c255c3b8-4c37-4d79-babc-d158004894ac.jpg)
 
+<p align=center>The events system is a simple extension to system actions that makes sure no method is over-subscribed to.</p>
+
 # Namespace
 <code>Scarlet.ModularComponents</code>
 
 <br>
-
-<p align=center>The events system is a simple extension to system actions that makes sure no method is over-subscribed to.</p>
 
 # Usage
 ## Event Creation
