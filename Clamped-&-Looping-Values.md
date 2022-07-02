@@ -1,6 +1,11 @@
-![ClampedLooping](https://user-images.githubusercontent.com/33253710/167203348-4049a4d4-84d7-43f8-b036-6bfa4917773c.jpg)
+![ClampedLooping](https://user-images.githubusercontent.com/33253710/177016532-24f91880-199e-4230-b68e-64688b9b9f35.jpg)
 
 <p align=center>Automatic clamping of common values as well as looping within the range.</p>
+
+# Namespace
+<code>Scarlet.General</code>
+
+<br>
 
 # Breakdown
 
