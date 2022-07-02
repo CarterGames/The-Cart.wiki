@@ -1,6 +1,11 @@
-![Referencing](https://user-images.githubusercontent.com/33253710/167202636-2fbc46d6-3719-47fa-8be1-9b581639fceb.jpg)
+![Referencing](https://user-images.githubusercontent.com/33253710/177016510-9cadb783-b909-4733-b5df-88800b373b26.jpg)
 
 <p align=center>Classes to help with referencing between scripts.</p>
+
+# Namespace
+<code>Scarlet.General</code>
+
+<br>
 
 # Usage
 The class is static so all you need to do is to use the classes method <code>GetComponentFromScene()</code> or <code>GetComponentsFromScene()</code>. Note this just gets from the active scene. If using a multi-scene setup then its recommended you get <code>MultiSceneRef</code> from <a href="https://github.com/JonathanMCarter/MultiScene">Multiscene</a>. The script works by getting all root objects in the scene and checking their children for the scrip tin question instead of going through each object individually.
