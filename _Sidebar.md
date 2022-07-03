@@ -15,7 +15,7 @@
 - [Clamped & Looping Values]
 - [Events]
 - [MinMax]
-- Panels
+- [Panels]
 - Easing
 
 [Home]: https://github.com/JonathanMCarter/Erissa/wiki
