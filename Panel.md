@@ -19,7 +19,7 @@ Follow the steps below to create a panel setup.
 2. Add either the <code>Panel</code> or <code>PanelE</code> script to the canvas object. This will add a canvas group as well if there isn't one already.
 3. Setup the <code>panelId</code> for the panel to make it unique.
 4. Edit the fade speed for how fast the canvas group fades in & out.
-5. Set the easing for the panel reveal & hiding. Set this to <code>None</code> is you just want it to appear & disappear.
+5. Set the easing for the panel reveal & hiding. Set this to <code>None</code> if you just want it to appear & disappear.
 6. Set the panel object to the parent of all the UI you want to reveal using the system.
 
 <br>
