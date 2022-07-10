@@ -17,6 +17,7 @@
 - [MinMax]
 - [Panels]
 - Easing
+- Loading
 
 [Home]: https://github.com/JonathanMCarter/Erissa/wiki
 
