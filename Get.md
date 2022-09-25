@@ -8,7 +8,6 @@
 <br>
 
 # Upcoming
-- <b>Random</b>, A class which returns random values.
 - <b>Chance</b>, A class which returns chance rolls.
 
 # Usage
@@ -24,3 +23,6 @@ Returns common dice rolls such as D4, D6, D8, D10, D12, D20, D100 as well as a d
 
 ![Dice - multi - custom](https://user-images.githubusercontent.com/33253710/167202345-3bab8653-1cde-44c0-b9d7-8f42f27f3c4d.png)
 ![Dice - multi](https://user-images.githubusercontent.com/33253710/167202354-d0d7754e-8db5-40ab-af6c-0df22b004536.png)
+
+### Rng
+Returns handy random values using a seeded based random so you can replicate the results to help with debugging. 
